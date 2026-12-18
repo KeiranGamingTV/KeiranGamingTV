@@ -8,19 +8,23 @@
 
 # 🡇 My Android Apps 🡇
 [![AuralArc](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAuralArc&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/AuralArc)
-[![NOAA Monitor](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FNOAA-Alert-Monitor&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/NOAA-Alert-Monitor) 
-[![GasTrack](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FGasTrack&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/GasTrack) 
-[![DeviceInfo](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FDeviceInfoApp&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/DeviceInfoApp)
-[![CloseStore-Timer](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FCloseStore-Timer&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/CloseStore-Timer)
-[![MeshWalkie](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FMeshWalkie&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/MeshWalkie)
+[![Keiran's NOAA Alert Monitor](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FKeirans-NOAA-Alert-Monitor&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Keirans-NOAA-Alert-Monitor)
+[![GasTrack](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FGasTrack&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/GasTrack)
+[![Antra for Android](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAntra-Android&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Antra-Android)
+[![Augmented Radar](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAugmented-Radar&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Augmented-Radar)
+[![Fantasy Live Notifs](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FFantasy-Live-Notifs&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Fantasy-Live-Notifs)
+[![Stream for Android](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2Fstream-android&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/stream-android)
+[![CloseStore Timer](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FCloseStore-Timer&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/CloseStore-Timer)
 [![DocumentWidget](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FDocumentWidget&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/DocumentWidget)
-[![AuralPDF](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAuralPDF&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/AuralPDF)
+[![DeviceInfo (WIP)](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FDeviceInfoApp&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/DeviceInfoApp)
+[![AuralPDF (WIP)](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAuralPDF&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/AuralPDF)
 
 
 # Check out my other repos!
 [![Duet LRC Repo](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FDuet-LRC-Lyric-File&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Duet-LRC-Lyric-File)
 [![DLRC Library](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2Fdlrc-library&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/dlrc-library)
-[![Samsung Labs](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAllSamsungLabs&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/AllSamsungLabs) 
+[![AuralArc's Website](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2Fauralarc-website&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/auralarc-website)
 [![DLRC Creator](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2Fdlrc-creator&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/dlrc-creator) 
+[![Samsung Labs](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FAllSamsungLabs&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/AllSamsungLabs) 
 [![Batch Multitool](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2FBatch-Multitool&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/Batch-Multitool) 
 [![WWOF](https://github-stats-extended.vercel.app/api/pin?username=KeiranGamingTV&repo=KeiranGamingTV%2Fweb-wheel-of-fortune&description_lines_count=3&theme=dark)](https://github.com/KeiranGamingTV/web-wheel-of-fortune) 
